@@ -27,3 +27,30 @@ DOI: https://doi.org/10.1016/j.ecoinf.2026.104190
 | COD-based | CHNet | [GitHub](https://github.com/akuan1234/CHNet) | Adam | 5e-5 | 24 | 180 | Adjust LR |
 | COD-based | ARNet-v2 | [GitHub](https://github.com/akuan1234/ARNet-v2) |Adam | 5e-5 | 8 | 200 | Adjust LR |
 | COD-based | AINet | [GitHub](https://github.com/hvelesaca/AINet) | AdamW | 1e-4 | 16 | 150 | CosineAnnealingLR |
+
+
+## Citation
+If you use this paper, please cite us, 
+```
+@article{velesaca2026camo-seals,
+  title = {Camo-Seals: A cross-spectral benchmark dataset for camouflaged seal detection in arctic aerial imagery},
+  author = {Henry O. Velesaca and Luigi Miranda and Andrea Mero and Ana María Jalca Montaño and Angel D. Sappa}
+  journal = {Ecological Informatics},
+  pages = {104190},
+  year = {2026},
+  issn  = {1574-9541},
+  doi  = {https://doi.org/10.1016/j.ecoinf.2026.104190}
+}
+```
+
+Please also acknowledge and cite the article,
+```
+@misc{noaArcticSeals2021,
+  author       = {{Alaska Fisheries Science Center}},
+  title        = {A Dataset for Machine Learning Algorithm Development},
+  year         = {2021},
+  howpublished = {NOAA Fisheries InPort; distributed by LILA BC},
+  url          = {https://www.fisheries.noaa.gov/inport/item/63322},
+  note         = {Released under the Community Data License Agreement (permissive variant). \url{https://lila.science/datasets/noaa-arctic-seals-2019/}, Accessed: 2026-10-16}
+}
+```
