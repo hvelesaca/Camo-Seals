@@ -1,6 +1,8 @@
 # Camo-Seals: A Cross-Spectral Benchmark Dataset for Camouflaged Seal Detection in Arctic Aerial Imagery
 This paper introduces Camo-Seals, a new benchmark dataset for cross-spectral camouflaged seal detection built from co-registered visible–thermal aerial image pairs acquired during Arctic wildlife surveys. To ensure a standardized and comprehensive evaluation, five widely recognized camouflaged object detection (COD) metrics are adopted, encompassing structural similarity, boundary accuracy, and global alignment. Fifteen state-of-the-art COD architectures are benchmarked across RGB, thermal, and fused cross-spectral inputs, covering a broad range of CNN-based, transformer-based, and multimodal designs. Results demonstrate that cross-spectral fusion consistently outperforms unimodal inference, with SWNet and AVNet achieving the best overall performance when combining RGB and thermal modalities, surpassing all single-modality baselines by up to 13% in weighted F-measure. The Camo-Seals dataset is publicly released to foster research at the intersection of computer vision, cross-spectral fusion, and ecological monitoring of camouflaged Arctic wildlife.
 
+DOI: https://doi.org/10.1016/j.ecoinf.2026.104190
+
 ### Repositories and results
 
 | Category | Technique | Repository | Optimizer | LR | BS | Epochs | Scheduler |
