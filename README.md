@@ -6,7 +6,7 @@ DOI: https://doi.org/10.1016/j.ecoinf.2026.104190
 ### Repositories and results
 | Technique | Repository | Results |
 | :--- | :--- | :--- |
-| BASNet | https://github.com/xuebinqin/BASNet | [RGB](./results/BASNet_Seals_RGB) \| [Thermal](./results/BASNet_Seal_Thermal) |
+| BASNet | https://github.com/xuebinqin/BASNet | [RGB](./results/BASNet_Seals_RGB) \| [Thermal](./results/BASNet_Seals_Thermal) |
 | SINet-v2 | https://github.com/GewelsJI/SINet-V2 | [RGB](./results/SINet-v2_Seals_RGB) \| [Thermal](./results/SINet-v2_Seals_Thermal) |
 | C²F-Net | https://github.com/thograce/C2FNet | [RGB](./results/C2FNet_Seals_RGB) \| [Thermal](./results/C2FNet_Seals_Thermal) |
 | BGNet | https://github.com/thograce/BGNet | [RGB](./results/BGNet_Seals_RGB) \| [Thermal](./results/BGNet_Seals_Thermal) |
