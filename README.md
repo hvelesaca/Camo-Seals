@@ -4,30 +4,29 @@ This paper introduces Camo-Seals, a new benchmark dataset for cross-spectral cam
 DOI: https://doi.org/10.1016/j.ecoinf.2026.104190
 
 ### Repositories and results
-
-| Category | Technique | Repository | Optimizer | LR | BS | Epochs | Scheduler |
-|---|---|---|---|---:|---:|---:|---|
-| AD-based | DRAEM | [GitHub](https://github.com/VitjanZ/DRAEM) | Adam | 1e-3 | 8 | 700 | MultiStepLR |
-| AD-based | MMR | [GitHub](https://github.com/zhangzilongc/MMR) | AdamW | 5e-2 | 64 | 200 | — |
-| AD-based | MemSeg | [GitHub](https://github.com/TooTouch/MemSeg) | AdamW | 3e-2 | 8 | 1000 | CosineAnnealingWR |
-| AD-based | CLIP | [GitHub](https://github.com/maticFuc/AnomalyVFM) | — | — | — | — | — |
-| AD-based | DINOv2 | [GitHub](https://github.com/maticFuc/AnomalyVFM) | — | — | — | — | — |
-| AD-based | DINOv3 | [GitHub](https://github.com/maticFuc/AnomalyVFM) | — | — | — | — | — |
-| AD-based | RADIO | [GitHub](https://github.com/maticFuc/AnomalyVFM) | — | — | — | — | — |
-| AD-based | SigLIP2 | [GitHub](https://github.com/maticFuc/AnomalyVFM) | — | — | — | — | — |
-| COD-based | BASNet | [GitHub](https://github.com/xuebinqin/BASNet) | Adam | 1e-3 | 8 | 1000 | ReduceLROnPlateau |
-| COD-based | SINet-v2 | [GitHub](https://github.com/GewelsJI/SINet-V2) | Adam | 1e-4 | 16 | 150 | Custom (Adjust LR) |
-| COD-based | BGNet | [GitHub](https://github.com/thograce/BGNet) | Adam | 1e-4 | 12 | 100 | Custom (Poly LR) |
-| COD-based | OCENet | [GitHub](https://github.com/Carlisle-Liu/OCENet) | Adam | 1e-5 | 4 | 50 | StepLR |
-| COD-based | DGNet | [GitHub](https://github.com/gewelsji/dgnet) | AdamW | 5e-5 | 16 | 150 | CosineAnnealingLR |
-| COD-based | HitNet | [GitHub](https://github.com/HUuxiaobin/HitNet) | AdamW | 1e-4 | 8 | 150 | Custom (Adjust LR) |
-| COD-based | PCNet | [GitHub](https://github.com/yjybuaa/PlantCamo) | AdamW | 1e-4 | 8 | 150 | Custom (Adjust LR) |
-| COD-based | CTF-Net | [GitHub](https://github.com/zcc0616/CTF-Net) | Adam | 1e-4 | 12 | 100 | Custom (Poly LR) |
-| COD-based | ARNet | [GitHub](https://github.com/akuan1234/ARNet) | Adam | 5e-5 | 16 | 150 | Adjust LR |
-| COD-based | CHNet | [GitHub](https://github.com/akuan1234/CHNet) | Adam | 5e-5 | 24 | 180 | Adjust LR |
-| COD-based | ARNet-v2 | [GitHub](https://github.com/akuan1234/ARNet-v2) |Adam | 5e-5 | 8 | 200 | Adjust LR |
-| COD-based | AINet | [GitHub](https://github.com/hvelesaca/AINet) | AdamW | 1e-4 | 16 | 150 | CosineAnnealingLR |
-
+| Technique | Repository | Results |
+| :--- | :--- | :--- |
+| BASNet | https://github.com/xuebinqin/BASNet | [RGB](./results/BASNet_Seals_RGB) \| [Thermal](./results/BASNet_Seal_Thermal) |
+| SINet-v2 | https://github.com/GewelsJI/SINet-V2 | [RGB](./results/SINet-v2_Seals_RGB) \| [Thermal](./results/SINet-v2_Seals_Thermal) |
+| C²F-Net | https://github.com/thograce/C2FNet | [RGB](./results/C2FNet_Seals_RGB) \| [Thermal](./results/C2FNet_Seals_Thermal) |
+| BGNet | https://github.com/thograce/BGNet | [RGB](./results/BGNet_Seals_RGB) \| [Thermal](./results/BGNet_Seals_Thermal) |
+| OCENet | https://github.com/Carlisle-Liu/OCENet | [RGB](./results/OCENet_Seals_RGB) \| [Thermal](./results/OCENet_Seals_Thermal) |
+| DGNet | https://github.com/gewelsji/dgnet | [RGB](./results/DGNet_Seals_RGB) \| [Thermal](./results/DGNet_Seals_Thermal) |
+| HitNet | https://github.com/HUuxiaobin/HitNet | [RGB](./results/HitNet_Seals_RGB) \| [Thermal](./results/HitNet_Seals_Thermal) |
+| ARNet | https://github.com/akuan1234/ARNet | [RGB](./results/ARNet_Seals_RGB) \| [Thermal](./results/ARNet_Seals_Thermal) |
+| ARNet-v2 | https://github.com/akuan1234/ARNet-v2 | [RGB](./results/ARNet-v2_Seals_RGB) \| [Thermal](./results/ARNet-v2_Seals_Thermal) |
+| CHNet | https://github.com/akuan1234/CHNet | [RGB](./results/CHNet_Seals_RGB) \| [Thermal](./results/CHNet_Seals_Thermal) |
+| CTF-Net | https://github.com/zcc0616/CTF-Net | [RGB](./results/CTF-Net_Seals_RGB) \| [Thermal](./results/CTF-Net_Seals_Thermal) |
+| PCNet | https://github.com/yjybuaa/PlantCamo | [RGB](./results/PCNet_Seals_RGB) \| [Thermal](./results/PCNet_Seals_Thermal) |
+| SegDINO | https://github.com/script-Yang/SegDINO | [RGB](./results/SegDINO_Seals_RGB) \| [Thermal](./results/SegDINO_Seals_Thermal) |
+| AINet | https://github.com/hvelesaca/AINet | [RGB](./results/AINet_Seals_RGB) \| [Thermal](./results/AINet_Seals_Thermal) |
+| SAM2-UNet | https://github.com/WZH0120/SAM2-UNet | [RGB](./results/SAM2-UNet_Seals_RGB) \| [Thermal](./results/SAM2-UNet_Seals_Thermal) |
+| RTFNet | https://github.com/yuxiangsun/RTFNet | [RGB](./results/RTFNet_Seals_RGB) \| [Thermal](./results/RTFNet_Seals_Thermal) \| [RGB + Thermal](./results/RTFNet_Seals_RGB_Thermal) |
+| FEANet | https://github.com/matrixgame2018/FEANet | [RGB](./results/FEANet_Seals_RGB) \| [Thermal](./results/FEANet_Seals_Thermal) \| [RGB + Thermal](./results/FEANet_Seals_RGB_Thermal) |
+| TDFusion | https://github.com/HaowenBai/TDFusion | [RGB](./results/TDFusion_Seals_RGB) \| [Thermal](./results/TDFusion_Seals_Thermal) \| [RGB + Thermal](./results/TDFusion_Seals_RGB_Thermal) |
+| AVNet | https://github.com/hvelesaca/AVNet | [RGB](./results/AVNet_Seals_RGB) \| [Thermal](./results/AVNet_Seals_Thermal) \| [RGB + Thermal](./results/AVNet_Seals_RGB_Thermal) |
+| FCBNet | https://github.com/leoxthomas/fcbnet | [RGB](./results/FCBNet_Seals_RGB) \| [Thermal](./results/FCBNet_Seals_Thermal) \| [RGB + Thermal](./results/FCBNet_Seals_RGB_Thermal) |
+| SWNet | https://github.com/hvelesaca/SWNet | [RGB](./results/SWNet_Seals_RGB) \| [Thermal](./results/SWNet_Seals_Thermal) \| [RGB + Thermal](./results/SWNet_Seals_RGB_Thermal) |
 
 ## Citation
 If you use this paper, please cite us, 
