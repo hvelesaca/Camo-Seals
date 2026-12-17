@@ -12,7 +12,7 @@ DOI: https://doi.org/10.1016/j.ecoinf.2026.104190
 | BGNet | https://github.com/thograce/BGNet | [RGB](./results/BGNet_Seals_RGB) \| [Thermal](./results/BGNet_Seals_Thermal) |
 | OCENet | https://github.com/Carlisle-Liu/OCENet | [RGB](./results/OCENet_Seals_RGB) \| [Thermal](./results/OCENet_Seals_Thermal) |
 | DGNet | https://github.com/gewelsji/dgnet | [RGB](./results/DGNet_Seals_RGB) \| [Thermal](./results/DGNet_Seals_Thermal) |
-| HitNet | https://github.com/HUuxiaobin/HitNet | [RGB](./results/HitNet_Seals_RGB) \| [Thermal](./results/HitNet_Seals_Thermal) |
+| HitNet | https://github.com/HUuxiaobin/HitNet | [RGB](./results/Hitnet_Seals_RGB) \| [Thermal](./results/Hitnet_Seals_Thermal) |
 | ARNet | https://github.com/akuan1234/ARNet | [RGB](./results/ARNet_Seals_RGB) \| [Thermal](./results/ARNet_Seals_Thermal) |
 | ARNet-v2 | https://github.com/akuan1234/ARNet-v2 | [RGB](./results/ARNet-v2_Seals_RGB) \| [Thermal](./results/ARNet-v2_Seals_Thermal) |
 | CHNet | https://github.com/akuan1234/CHNet | [RGB](./results/CHNet_Seals_RGB) \| [Thermal](./results/CHNet_Seals_Thermal) |
